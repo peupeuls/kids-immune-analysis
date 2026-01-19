@@ -9,7 +9,7 @@ from sklearn.metrics import classification_report, confusion_matrix
 from sklearn.preprocessing import StandardScaler
 
 
-df = pd.read_excel("/Users/sofiamorozova/Desktop/ДИПЛОМ/анализ/больные-здоровые.xlsx", header=0)
+df = pd.read_excel("/Users/sofiamorozova/Desktop/kids-immune-analysis/kids-immune-analysis/больные-здоровые.xlsx", header=0)
 
 
 print(df.head())
